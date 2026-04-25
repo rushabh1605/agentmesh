@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>What's Next</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #09090b;
+            color: #fafafa;
+            font-family: -apple-system, system-ui, sans-serif;
+        }
+
+        .container {
+            max-width: 1000px;
+            padding: 60px;
+        }
+
+        .label {
+            color: #10b981;
+            font-size: 14px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 56px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin: 0 0 50px 0;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            background: #18181b;
+            border: 1px solid #27272a;
+            border-radius: 16px;
+            padding: 32px;
+        }
+
+        .card h2 {
+            font-size: 20px;
+            color: #10b981;
+            margin: 0 0 16px 0;
+            letter-spacing: 0.05em;
+        }
+
+        .card ul {
+            font-size: 20px;
+            line-height: 1.6;
+            color: #d4d4d8;
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .card li {
+            margin-bottom: 12px;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 24px;
+            color: #a1a1aa;
+        }
+
+        .footer strong {
+            color: #10b981;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="label">What we built · What's next</div>
+        <h1>The economic layer for the agentic web.</h1>
+        <div class="grid">
+            <div class="card">
+                <h2>SHIPPED TODAY</h2>
+                <ul>
+                    <li>Multi-agent orchestration with Gemini + OSS models</li>
+                    <li>Per-task USDC payments between agents</li>
+                    <li>Real on-chain settlement on Arc testnet</li>
+                    <li>Live transaction dashboard</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h2>WHAT'S NEXT</h2>
+                <ul>
+                    <li>Every agent payment on-chain</li>
+                    <li>Open agent marketplace — anyone deploys</li>
+                    <li>Reputation system tied to wallet history</li>
+                    <li>Mainnet on Arc when it ships</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer">Built on <strong>Arc + Circle</strong> · <strong>Gemini</strong> · <strong>Featherless
+                AI</strong></div>
+    </div>
+</body>
+
+</html>
